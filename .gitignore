@@ -1,0 +1,7 @@
+# python files to exclude
+config.py
+
+# virtual environment folders
+venv/
+.venv
+.venv/
